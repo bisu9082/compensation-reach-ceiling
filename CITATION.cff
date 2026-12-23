@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this replication package, please cite the article below."
+title: "Replication package: Bounding the Reach of Public Compensation Schemes"
+abstract: >-
+  Code, data and value ledgers that reproduce every number, table and figure in
+  "Bounding the Reach of Public Compensation Schemes: A Pre-Event Indicator for
+  Chemical, Biological and Radiological Incidents".
+type: software
+license: MIT
+version: 1.0.0
+authors:
+  - family-names: Cha
+    given-names: Janghyeon
+    orcid: "https://orcid.org/0009-0002-1419-1832"
+    affiliation: "Counter-Terrorism and Crisis Management Division, Korean National Police Agency"
+  - family-names: Kang
+    given-names: Ku
+    orcid: "https://orcid.org/0000-0001-8739-218X"
+    affiliation: "CBRN Defense Research Institute, Seoul, Republic of Korea"
+keywords:
+  - public compensation schemes
+  - eligibility criteria
+  - coverage ceiling
+  - composite indicators
+  - variance-based sensitivity analysis

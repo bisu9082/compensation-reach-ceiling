@@ -1,0 +1,17 @@
+{
+ "decon_total": 320000000.0,
+ "capitol_epa": 27000000.0,
+ "medical": 177000000.0,
+ "naive_sum": 524000000.0,
+ "separated_sum": 497000000.0,
+ "double_count": 27000000.0,
+ "double_count_share": 0.05432595573440644,
+ "capitol_share_of_decon": 0.084375,
+ "decon_to_medical_ratio": 1.807909604519774,
+ "decon_total_musd": 320.0,
+ "capitol_epa_musd": 27.0,
+ "medical_musd": 177.0,
+ "naive_sum_musd": 524.0,
+ "separated_sum_musd": 497.0,
+ "double_count_musd": 27.0
+}

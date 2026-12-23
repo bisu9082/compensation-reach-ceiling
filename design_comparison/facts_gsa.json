@@ -1,0 +1,482 @@
+{
+ "tokyo": {
+  "ceiling": [
+   {
+    "input": "p5",
+    "prcc": 0.861
+   },
+   {
+    "input": "injury_short.Y",
+    "prcc": -0.82
+   },
+   {
+    "input": "pm",
+    "prcc": 0.572
+   },
+   {
+    "input": "injury_short.phi",
+    "prcc": -0.55
+   },
+   {
+    "input": "injury_short.f",
+    "prcc": -0.522
+   },
+   {
+    "input": "injury_short.M",
+    "prcc": -0.441
+   }
+  ],
+  "D2_margin": [
+   {
+    "input": "tau",
+    "prcc": 0.882
+   },
+   {
+    "input": "p5",
+    "prcc": -0.705
+   },
+   {
+    "input": "injury_short.Y",
+    "prcc": 0.686
+   },
+   {
+    "input": "injury_long.Y",
+    "prcc": -0.582
+   },
+   {
+    "input": "delta",
+    "prcc": -0.375
+   },
+   {
+    "input": "injury_long.T_hi",
+    "prcc": 0.348
+   }
+  ],
+  "D2a_margin": [
+   {
+    "input": "injury_long.Y",
+    "prcc": -0.669
+   },
+   {
+    "input": "H",
+    "prcc": -0.638
+   },
+   {
+    "input": "injury_long.T_hi",
+    "prcc": 0.482
+   },
+   {
+    "input": "disab_other.consol",
+    "prcc": 0.365
+   },
+   {
+    "input": "p5",
+    "prcc": -0.347
+   },
+   {
+    "input": "injury_short.M",
+    "prcc": 0.316
+   }
+  ]
+ },
+ "anthrax": {
+  "ceiling": [
+   {
+    "input": "pm",
+    "prcc": 0.99
+   },
+   {
+    "input": "exposed_pep.Y",
+    "prcc": -0.693
+   },
+   {
+    "input": "H",
+    "prcc": -0.384
+   },
+   {
+    "input": "exposed_pep.M",
+    "prcc": -0.384
+   },
+   {
+    "input": "injury_long.Y",
+    "prcc": 0.364
+   },
+   {
+    "input": "p5",
+    "prcc": 0.325
+   }
+  ],
+  "D2_margin": [
+   {
+    "input": "tau",
+    "prcc": 0.994
+   },
+   {
+    "input": "pm",
+    "prcc": -0.951
+   },
+   {
+    "input": "delta",
+    "prcc": -0.862
+   },
+   {
+    "input": "exposed_pep.M",
+    "prcc": 0.27
+   },
+   {
+    "input": "injury_long.Y",
+    "prcc": -0.159
+   },
+   {
+    "input": "exposed_pep.phi",
+    "prcc": 0.144
+   }
+  ],
+  "D2a_margin": [
+   {
+    "input": "exposed_pep.Y",
+    "prcc": -0.803
+   },
+   {
+    "input": "pm",
+    "prcc": -0.675
+   },
+   {
+    "input": "exposed_pep.M",
+    "prcc": 0.618
+   },
+   {
+    "input": "tau",
+    "prcc": 0.6
+   },
+   {
+    "input": "H",
+    "prcc": -0.413
+   },
+   {
+    "input": "exposed_pep.phi",
+    "prcc": 0.206
+   }
+  ]
+ },
+ "goiania": {
+  "ceiling": [
+   {
+    "input": "pm",
+    "prcc": 0.918
+   },
+   {
+    "input": "p5",
+    "prcc": 0.78
+   },
+   {
+    "input": "injury_long.Y",
+    "prcc": 0.656
+   },
+   {
+    "input": "contam_internal.Y",
+    "prcc": -0.654
+   },
+   {
+    "input": "H",
+    "prcc": -0.651
+   },
+   {
+    "input": "injury_long.M",
+    "prcc": 0.619
+   }
+  ],
+  "D2_margin": [
+   {
+    "input": "tau",
+    "prcc": 0.984
+   },
+   {
+    "input": "pm",
+    "prcc": -0.875
+   },
+   {
+    "input": "delta",
+    "prcc": -0.743
+   },
+   {
+    "input": "injury_long.Y",
+    "prcc": -0.666
+   },
+   {
+    "input": "p5",
+    "prcc": -0.624
+   },
+   {
+    "input": "contam_internal.Y",
+    "prcc": 0.484
+   }
+  ],
+  "D2a_margin": [
+   {
+    "input": "tau",
+    "prcc": 0.652
+   },
+   {
+    "input": "H",
+    "prcc": -0.625
+   },
+   {
+    "input": "pm",
+    "prcc": -0.531
+   },
+   {
+    "input": "injury_long.Y",
+    "prcc": -0.523
+   },
+   {
+    "input": "contam_internal.M",
+    "prcc": 0.437
+   },
+   {
+    "input": "injury_long.T_hi",
+    "prcc": 0.339
+   }
+  ]
+ },
+ "polonium": {
+  "ceiling": [
+   {
+    "input": "pm",
+    "prcc": 0.998
+   },
+   {
+    "input": "death.M",
+    "prcc": 0.664
+   },
+   {
+    "input": "exposed_monitored.Y",
+    "prcc": -0.593
+   },
+   {
+    "input": "H",
+    "prcc": -0.454
+   },
+   {
+    "input": "exposed_monitored.M",
+    "prcc": -0.294
+   },
+   {
+    "input": "exposed_monitored.phi",
+    "prcc": -0.197
+   }
+  ],
+  "D2_margin": [
+   {
+    "input": "tau",
+    "prcc": 0.994
+   },
+   {
+    "input": "pm",
+    "prcc": -0.952
+   },
+   {
+    "input": "delta",
+    "prcc": -0.869
+   },
+   {
+    "input": "exposed_monitored.Y",
+    "prcc": -0.247
+   },
+   {
+    "input": "exposed_monitored.M",
+    "prcc": 0.198
+   },
+   {
+    "input": "death.M",
+    "prcc": -0.106
+   }
+  ],
+  "D2a_margin": [
+   {
+    "input": "exposed_monitored.Y",
+    "prcc": -0.814
+   },
+   {
+    "input": "pm",
+    "prcc": -0.675
+   },
+   {
+    "input": "exposed_monitored.M",
+    "prcc": 0.626
+   },
+   {
+    "input": "tau",
+    "prcc": 0.614
+   },
+   {
+    "input": "H",
+    "prcc": -0.424
+   },
+   {
+    "input": "exposed_monitored.phi",
+    "prcc": 0.154
+   }
+  ]
+ },
+ "salisbury": {
+  "ceiling": [
+   {
+    "input": "p5",
+    "prcc": 0.857
+   },
+   {
+    "input": "exposed_monitored.Y",
+    "prcc": -0.847
+   },
+   {
+    "input": "pm",
+    "prcc": 0.672
+   },
+   {
+    "input": "injury_long.Y",
+    "prcc": 0.586
+   },
+   {
+    "input": "H",
+    "prcc": -0.55
+   },
+   {
+    "input": "injury_long.M",
+    "prcc": 0.512
+   }
+  ],
+  "D2_margin": [
+   {
+    "input": "tau",
+    "prcc": 0.915
+   },
+   {
+    "input": "exposed_monitored.Y",
+    "prcc": 0.745
+   },
+   {
+    "input": "p5",
+    "prcc": -0.72
+   },
+   {
+    "input": "injury_long.Y",
+    "prcc": -0.672
+   },
+   {
+    "input": "pm",
+    "prcc": -0.491
+   },
+   {
+    "input": "delta",
+    "prcc": -0.403
+   }
+  ],
+  "D2a_margin": [
+   {
+    "input": "injury_long.Y",
+    "prcc": -0.758
+   },
+   {
+    "input": "injury_long.T_hi",
+    "prcc": 0.538
+   },
+   {
+    "input": "H",
+    "prcc": -0.526
+   },
+   {
+    "input": "tau",
+    "prcc": 0.502
+   },
+   {
+    "input": "exposed_monitored.M",
+    "prcc": 0.444
+   },
+   {
+    "input": "p5",
+    "prcc": -0.384
+   }
+  ]
+ },
+ "boston": {
+  "ceiling": [
+   {
+    "input": "p5",
+    "prcc": 0.97
+   },
+   {
+    "input": "injury_short.Y",
+    "prcc": -0.651
+   },
+   {
+    "input": "disab_other.c",
+    "prcc": 0.55
+   },
+   {
+    "input": "pm",
+    "prcc": 0.549
+   },
+   {
+    "input": "disab_other.Y",
+    "prcc": 0.492
+   },
+   {
+    "input": "H",
+    "prcc": 0.446
+   }
+  ],
+  "D2_margin": [
+   {
+    "input": "p5",
+    "prcc": -0.863
+   },
+   {
+    "input": "tau",
+    "prcc": 0.795
+   },
+   {
+    "input": "H",
+    "prcc": -0.509
+   },
+   {
+    "input": "injury_short.Y",
+    "prcc": 0.422
+   },
+   {
+    "input": "disab_other.c",
+    "prcc": -0.387
+   },
+   {
+    "input": "disab_other.consol",
+    "prcc": 0.353
+   }
+  ],
+  "D2a_margin": [
+   {
+    "input": "H",
+    "prcc": -0.616
+   },
+   {
+    "input": "disab_other.consol",
+    "prcc": 0.534
+   },
+   {
+    "input": "p5",
+    "prcc": -0.53
+   },
+   {
+    "input": "injury_long.Y",
+    "prcc": -0.402
+   },
+   {
+    "input": "tau",
+    "prcc": 0.302
+   },
+   {
+    "input": "disab_other.c",
+    "prcc": -0.286
+   }
+  ]
+ }
+}

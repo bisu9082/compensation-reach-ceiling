@@ -1,0 +1,32 @@
+{
+ "tokyo": {
+  "p_kr_above_jp": 0.0,
+  "p_uktariff_above_jp": 0.0,
+  "median_kr_minus_jp": -0.32416375536682834
+ },
+ "anthrax": {
+  "p_kr_above_jp": 0.9711,
+  "p_uktariff_above_jp": 0.8493,
+  "median_kr_minus_jp": 0.09190114447964995
+ },
+ "goiania": {
+  "p_kr_above_jp": 0.6854,
+  "p_uktariff_above_jp": 0.0737,
+  "median_kr_minus_jp": 0.027830119135243636
+ },
+ "polonium": {
+  "p_kr_above_jp": 1.0,
+  "p_uktariff_above_jp": 1.0,
+  "median_kr_minus_jp": 0.09919528153934878
+ },
+ "salisbury": {
+  "p_kr_above_jp": 0.2418,
+  "p_uktariff_above_jp": 0.0001,
+  "median_kr_minus_jp": -0.050044209012179264
+ },
+ "boston": {
+  "p_kr_above_jp": 0.0,
+  "p_uktariff_above_jp": 0.0,
+  "median_kr_minus_jp": -0.28941165151865067
+ }
+}
