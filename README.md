@@ -1,5 +1,7 @@
 # Replication package: Bounding the Reach of Public Compensation Schemes
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25570525.svg)](https://doi.org/10.5281/zenodo.25570525)
+
 Replication code and data for *Bounding the Reach of Public Compensation Schemes: A Pre-Event
 Indicator for Chemical, Biological and Radiological Incidents*, by Janghyeon Cha and Ku Kang.
 
@@ -61,3 +63,12 @@ The run takes about 40 seconds on two cores.
 `14_plume.py` computes an area ratio and the exposure ratio that follows from it. It carries no
 agent, no released quantity, no toxicity parameter and no exposure duration, and it cannot produce
 a casualty estimate. This is deliberate and is stated in Section 4.4 of the manuscript.
+
+## Citing this package
+
+Cite the article, and cite this package by the DOI of the version you used.
+
+Cha, J., & Kang, K. (2026). *Replication package: Bounding the Reach of Public Compensation
+Schemes* (v1.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25570525
+
+`10.5281/zenodo.25570524` is the concept DOI and always resolves to the most recent version.
