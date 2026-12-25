@@ -18,7 +18,7 @@ Gate architecture of the three rule sets:
   Korea : duration threshold 5 weeks (35 days), mental-health treatment counts
   UK    : duration threshold 13 weeks (seriously disabling) or 28 weeks (moderately disabling)
           for the illness route; disabling mental injury 6 weeks with specialist confirmation;
-          and for health costs a second test of more than 28 weeks of lost earning capacity
+          and for special expenses a second test of more than 28 weeks of lost earning capacity
 """
 import os as _os
 _D = _os.path.dirname(_os.path.abspath(__file__))

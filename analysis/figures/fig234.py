@@ -23,16 +23,18 @@ THR = [1, 35, 91, 196]
 KQ = ['crc_jp_strict','crc_kr_strict','crc_uk_tariff','crc_uk_health']
 for i in INC:
     v = [F3[i][k][1] for k in KQ]; up = v[1] > v[0]
-    ax.plot(THR, v, '-o', ms=2.8, lw=1.6 if up else 1.0,
-            color='#d95f02' if up else '0.45', zorder=3 if up else 2)
-    ax.annotate(SH[i], (196, v[3]), xytext=(9, {'boston':9,'tokyo':-2,'salisbury':8,
-                'goiania':-1,'anthrax':11,'polonium':-9}[i]), textcoords='offset points',
+    _c = '#d95f02' if up else '0.45'; _lw = 1.6 if up else 1.0; _z = 3 if up else 2
+    # solid across the three rule-set gates; dashed into the component ceiling, which is not a gate
+    ax.plot(THR[:3], v[:3], '-o', ms=2.8, lw=_lw, color=_c, zorder=_z)
+    ax.plot(THR[2:], v[2:], '--o', ms=2.8, lw=_lw, color=_c, zorder=_z)
+    ax.annotate(SH[i], (196, v[3]), xytext=(9, {'boston':9,'tokyo':-2,'salisbury':10,
+                'goiania':4,'anthrax':4,'polonium':-9}[i]), textcoords='offset points',
                 fontsize=8, va='center', color='#d95f02' if up else '0.3',
                 arrowprops=dict(arrowstyle='-', color='#d95f02' if up else '0.6', lw=0.5, shrinkA=1, shrinkB=1))
 ax.set_xscale('log'); ax.set_xticks(THR)
-ax.set_xticklabels(['1 d\nJapan','35 d\nKorea','91 d\nUK tariff','196 d\nUK health'])
+ax.set_xticklabels(['1 d\nJapan','35 d\nKorea','91 d\nUK tariff','196 d\nUK para 50'])
 ax.set_xlim(0.8, 900); ax.set_ylim(-0.08, 1.08)
-ax.set_xlabel('statutory duration threshold for the qualifying condition')
+ax.set_xlabel('duration threshold in days (last point: special-expenses test, not a gate)')
 ax.set_ylabel('Compensation Reach Ceiling  $\\bar{q}$')
 ax.grid(ls=':', lw=0.5, color='0.8')
 ax.plot([], [], '-o', ms=2.8, color='#d95f02', lw=1.6, label='ceiling rises from Japan to Korea')

@@ -10,7 +10,7 @@ D = json.load(open(_os.path.join(_R,'facts','facts_crc_rho.json')))
 RHO = np.array(D['rho']); C = D['curves']; OBS = D['observed']
 XS, RD = 200.0, 30.0
 CK = [('crc_jp','Japan 2008','#1b7837','-'), ('crc_kr','Korea','#2166ac','--'),
-      ('crc_ukt','UK 2012 tariff','#b2182b','-.'), ('crc_ukh','UK 2012 health cost','#762a83',(0,(1,1)))]
+      ('crc_ukt','UK 2012 tariff','#b2182b','-.'), ('crc_ukh','UK 2012 special expenses','#762a83',(0,(1,1)))]
 NMO = {'tokyo':'Tokyo','anthrax':'anthrax','goiania':'Goi\u00e2nia','polonium':'Po-210',
        'salisbury':'Salisbury','boston':'Boston'}
 
@@ -98,7 +98,7 @@ ax.annotate('the ranking inverts\nat $\\rho \\approx 75$', xy=(75,0.185), xytext
             bbox=dict(fc='white', ec='0.7', lw=0.5, alpha=0.95, pad=2.5),
             arrowprops=dict(arrowstyle='-|>', color='0.45', lw=0.9, shrinkA=2, shrinkB=2))
 ax.text(0.30, 0.035, 'conventional-like', fontsize=8, color='0.4', ha='left')
-ax.text(2400, 0.035, 'exposure-dominated', fontsize=8, color='0.4', ha='right')
+ax.text(2400, 0.30, 'exposure-dominated', fontsize=8, color='0.4', ha='right')
 ax.set_xlabel(r'exposure ratio  $\rho$')
 ax.set_ylabel('Compensation Reach Ceiling')
 ax.grid(ls=':', lw=0.5, color='0.82')

@@ -11,7 +11,7 @@ INC = ['tokyo','anthrax','goiania','polonium','salisbury','boston']
 NM = {'tokyo':'Tokyo sarin 1995','anthrax':'US anthrax letters 2001','goiania':'Goi\u00e2nia Cs-137 1987',
       'polonium':'London Po-210 2006','salisbury':'Salisbury Novichok 2018','boston':'Boston Marathon 2013'}
 KEYS = [('crc_jp_strict','Japan 2008','#1b7837'), ('crc_kr_strict','Korea','#2166ac'),
-        ('crc_uk_tariff','UK 2012 tariff','#b2182b'), ('crc_uk_health','UK 2012 health cost','#762a83')]
+        ('crc_uk_tariff','UK 2012 tariff','#b2182b'), ('crc_uk_health','UK 2012 special expenses','#762a83')]
 QUAL = ('death','disab_care','disab_other','injury_long')
 
 fig = plt.figure(figsize=(W, 6.9))
