@@ -1,13 +1,13 @@
 cff-version: 1.2.0
 message: "If you use this replication package, please cite the article below."
-title: "Replication package: Bounding the Reach of Public Compensation Schemes"
+title: "Replication package: Recognition before distribution"
 abstract: >-
   Code, data and value ledgers that reproduce every number, table and figure in
-  "Bounding the Reach of Public Compensation Schemes: A Pre-Event Indicator for
-  Chemical, Biological and Radiological Incidents".
+  "Recognition before distribution: A compensation reach ceiling for populations
+  created by a hazardous material release".
 type: software
 license: MIT
-version: 1.0.0
+version: 1.0.1
 authors:
   - family-names: Cha
     given-names: Janghyeon
@@ -18,8 +18,14 @@ authors:
     orcid: "https://orcid.org/0000-0001-8739-218X"
     affiliation: "CBRN Defense Research Institute, Seoul, Republic of Korea"
 keywords:
-  - public compensation schemes
+  - environmental justice
+  - recognition
+  - victim compensation
   - eligibility criteria
-  - coverage ceiling
-  - composite indicators
+  - policy indicators
+  - hazardous material release
   - variance-based sensitivity analysis
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25570524
+    description: Concept DOI, always resolves to the most recent version

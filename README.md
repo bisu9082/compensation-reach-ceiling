@@ -1,9 +1,9 @@
-# Replication package: Bounding the Reach of Public Compensation Schemes
+# Replication package: Recognition before distribution
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25570525.svg)](https://doi.org/10.5281/zenodo.25570525)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25570524.svg)](https://doi.org/10.5281/zenodo.25570524)
 
-Replication code and data for *Bounding the Reach of Public Compensation Schemes: A Pre-Event
-Indicator for Chemical, Biological and Radiological Incidents*, by Janghyeon Cha and Ku Kang.
+Replication code and data for *Recognition before distribution: A compensation reach ceiling for
+populations created by a hazardous material release*, by Janghyeon Cha and Ku Kang.
 
 The indicator defined in the article, the Compensation Reach Ceiling, is the share of documented
 need that a scheme's qualifying conditions admit to any payment. It bounds coverage above for any
@@ -68,7 +68,7 @@ a casualty estimate. This is deliberate and is stated in Section 4.4 of the manu
 
 Cite the article, and cite this package by the DOI of the version you used.
 
-Cha, J., & Kang, K. (2026). *Replication package: Bounding the Reach of Public Compensation
-Schemes* (v1.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25570525
+Cha, J., & Kang, K. (2026). *Replication package: Recognition before distribution* (v1.0.1)
+[Software]. Zenodo. https://doi.org/10.5281/zenodo.25622417
 
 `10.5281/zenodo.25570524` is the concept DOI and always resolves to the most recent version.
